@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>Your Cart | E-Commerce</title>
+
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+    <!-- Bootstrap -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+
+    <style>
+
+        body {
+            background: #f5f7fb;
+        }
+
+
+        /* Navbar */
+
+        .navbar {
+            min-height: 70px;
+        }
+
+
+        /* Cart Hero */
+
+        .cart-hero {
+            background: linear-gradient(135deg, #0d6efd, #6610f2);
+            border-radius: 24px;
+            padding: 40px 25px;
+            color: white;
+            box-shadow: 0 10px 30px rgba(13, 110, 253, 0.18);
+        }
+
+
+        .cart-icon {
+            width: 75px;
+            height: 75px;
+            background: white;
+            color: #0d6efd;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+
+        /* Cards */
+
+        .cart-card {
+            border: none;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+        }
+
+
+        .cart-card .card-header {
+            border: none;
+            background: white;
+        }
+
+
+        /* Table */
+
+        .table {
+            margin-bottom: 0;
+        }
+
+
+        .table thead th {
+            color: #6c757d;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            padding: 18px 12px;
+            border-bottom: 1px solid #eee;
+        }
+
+
+        .table tbody td {
+            padding: 18px 12px;
+            vertical-align: middle;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+
+        .table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+
+        /* Summary */
+
+        .summary-card {
+            border: none;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+            position: sticky;
+            top: 90px;
+        }
+
+
+        .summary-header {
+            background: linear-gradient(135deg, #0d6efd, #6610f2);
+            color: white;
+            padding: 23px;
+        }
+
+
+        .summary-body {
+            padding: 25px;
+        }
+
+
+        /* Secure Box */
+
+        .secure-box {
+            background: #f0fff4;
+            border-radius: 15px;
+            padding: 15px;
+        }
+
+
+        /* Delivery Box */
+
+        .delivery-box {
+            background: #f5f8ff;
+            border-radius: 15px;
+            padding: 15px;
+        }
+
+
+        /* Buttons */
+
+        .continue-btn {
+            transition: 0.3s;
+        }
+
+
+        .continue-btn:hover {
+            transform: translateY(-2px);
+        }
+
+
+        /* Empty Cart */
+
+        .empty-cart {
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+
+        .empty-cart-icon {
+            width: 90px;
+            height: 90px;
+            background: #f1f3f5;
+            color: #adb5bd;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+
+        @media(max-width: 768px) {
+
+            .cart-hero {
+                padding: 30px 15px;
+            }
+
+
+            .cart-hero h1 {
+                font-size: 30px;
+            }
+
+
+            .summary-card {
+                position: static;
+            }
+
+
+            .table thead th,
+            .table tbody td {
+                padding: 12px 8px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+
+    <div class="container">
+
+
+        <a class="navbar-brand fw-bold fs-4 text-warning"
+           href="./index.html">
+
+            <i class="fa-solid fa-store me-2"></i>
+
+            E-Commerce
+
+        </a>
+
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+        <div class="collapse navbar-collapse"
+             id="navbarSupportedContent">
+
+
+            <ul class="navbar-nav me-auto">
+
+
+                <li class="nav-item">
+
+                    <a class="nav-link text-white"
+                       href="./index.html">
+
+                        <i class="fa-solid fa-house me-1"></i>
+
+                        Home
+
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a class="nav-link text-white"
+                       href="./addProduct.html">
+
+                        <i class="fa-solid fa-plus me-1"></i>
+
+                        Add Product
+
+                    </a>
+
+                </li>
+
+
+            </ul>
+
+
+            <!-- Cart -->
+
+            <a class="btn btn-outline-light position-relative"
+               href="./cart.html">
+
+                <i class="fa-solid fa-cart-shopping me-2"></i>
+
+                Cart
+
+
+                <span class="position-absolute top-0 start-100
+                             translate-middle badge rounded-pill bg-danger"
+                      id="cartLength">
+
+                    0
+
+                </span>
+
+            </a>
+
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+
+<!-- ================= CART ================= -->
+
+<section class="py-5">
+
+
+    <div class="container">
+
+
+        <!-- CART HEADER -->
+
+        <div class="cart-hero text-center mb-5">
+
+
+            <div class="cart-icon mb-3">
+
+                <i class="fa-solid fa-cart-shopping fs-2"></i>
+
+            </div>
+
+
+            <h1 class="fw-bold mb-2">
+
+                Your Shopping Cart
+
+            </h1>
+
+
+            <p class="mb-0 opacity-75">
+
+                Review your products before checkout
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- CART CONTENT -->
+
+        <div class="row g-4">
+
+
+            <!-- ================= CART ITEMS ================= -->
+
+            <div class="col-12 col-lg-8">
+
+
+                <div class="card cart-card">
+
+
+                    <!-- Card Header -->
+
+                    <div class="card-header p-4">
+
+
+                        <div class="d-flex justify-content-between
+                                    align-items-center">
+
+
+                            <div>
+
+
+                                <h5 class="fw-bold mb-1">
+
+                                    <i class="fa-solid fa-bag-shopping
+                                              text-primary me-2"></i>
+
+                                    Cart Items
+
+                                </h5>
+
+
+                                <small class="text-muted">
+
+                                    Products added to your cart
+
+                                </small>
+
+
+                            </div>
+
+
+                            <span class="badge bg-primary rounded-pill px-3 py-2">
+
+                                <i class="fa-solid fa-box me-1"></i>
+
+                                Items
+
+                            </span>
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- Table -->
+
+                    <div class="card-body p-0">
+
+
+                        <div class="table-responsive">
+
+
+                            <table class="table align-middle text-center">
+
+
+                                <thead class="table-light">
+
+
+                                    <tr>
+
+                                        <th>#</th>
+
+                                        <th class="text-start">
+                                            Product
+                                        </th>
+
+                                        <th>
+                                            Price
+                                        </th>
+
+                                        <th>
+                                            Quantity
+                                        </th>
+
+                                    </tr>
+
+
+                                </thead>
+
+
+                                <tbody id="renderCart">
+
+                                </tbody>
+
+
+                            </table>
+
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- ================= ORDER SUMMARY ================= -->
+
+            <div class="col-12 col-lg-4">
+
+
+                <div class="card summary-card">
+
+
+                    <!-- Summary Header -->
+
+                    <div class="summary-header">
+
+
+                        <h5 class="fw-bold mb-1">
+
+                            <i class="fa-solid fa-receipt me-2"></i>
+
+                            Order Summary
+
+                        </h5>
+
+
+                        <small class="opacity-75">
+
+                            Your total order amount
+
+                        </small>
+
+
+                    </div>
+
+
+
+                    <!-- Summary Body -->
+
+                    <div class="summary-body">
+
+
+                        <!-- Amount -->
+
+                        <div id="amtDetails">
+
+                        </div>
+
+
+
+                        <hr class="my-4">
+
+
+
+                        <!-- Secure Checkout -->
+
+                        <div class="secure-box mb-3">
+
+
+                            <div class="d-flex align-items-center">
+
+
+                                <div class="bg-success text-white
+                                            rounded-circle d-flex
+                                            align-items-center
+                                            justify-content-center"
+                                     style="width:42px;height:42px;">
+
+                                    <i class="fa-solid fa-shield-halved"></i>
+
+                                </div>
+
+
+                                <div class="ms-3">
+
+
+                                    <strong class="d-block">
+
+                                        Secure Checkout
+
+                                    </strong>
+
+
+                                    <small class="text-muted">
+
+                                        Safe & secure shopping
+
+                                    </small>
+
+
+                                </div>
+
+
+                            </div>
+
+
+                        </div>
+
+
+
+                        <!-- Delivery -->
+
+                        <div class="delivery-box mb-4">
+
+
+                            <div class="d-flex align-items-center">
+
+
+                                <div class="bg-primary bg-opacity-10
+                                            text-primary rounded-circle
+                                            p-3">
+
+                                    <i class="fa-solid fa-truck"></i>
+
+                                </div>
+
+
+                                <div class="ms-3">
+
+
+                                    <strong class="d-block">
+
+                                        Fast Delivery
+
+                                    </strong>
+
+
+                                    <small class="text-muted">
+
+                                        Quick & reliable delivery
+
+                                    </small>
+
+
+                                </div>
+
+
+                            </div>
+
+
+                        </div>
+
+
+
+                        <!-- Continue Shopping -->
+
+                        <a href="./index.html"
+                           class="btn btn-outline-primary
+                                  w-100 rounded-pill py-2 continue-btn">
+
+
+                            <i class="fa-solid fa-arrow-left me-2"></i>
+
+                            Continue Shopping
+
+
+                        </a>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ================= SCRIPTS ================= -->
+
+<script src="script.js"></script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+</script>
+
+
+</body>
+
+</html>
+
+
+
+

@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>E-Commerce | Home</title>
+
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+    <!-- Bootstrap -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+
+    <style>
+
+        body {
+            background: #f5f7fb;
+        }
+
+        /* Hero */
+
+        .hero-section {
+            background: linear-gradient(135deg, #f8fbff, #eef4ff);
+        }
+
+        .hero-image {
+            height: 400px;
+            object-fit: cover;
+            transition: 0.4s;
+        }
+
+        .hero-image:hover {
+            transform: scale(1.02);
+        }
+
+        .feature-box {
+            transition: 0.3s;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-section {
+            background: #f5f7fb;
+        }
+
+        .section-title {
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: #0d6efd;
+            border-radius: 10px;
+            margin: 10px auto 0;
+        }
+
+        .floating-card {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-8px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+
+        }
+
+        @media(max-width:768px) {
+
+            .hero-image {
+                height: 300px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+
+    <div class="container">
+
+
+        <a class="navbar-brand fw-bold fs-4 text-warning"
+           href="./index.html">
+
+            <i class="fa-solid fa-store me-2"></i>
+
+            E-Commerce
+
+        </a>
+
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+        <div class="collapse navbar-collapse"
+             id="navbarSupportedContent">
+
+
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+
+                <li class="nav-item">
+
+                    <a class="nav-link active text-white"
+                       href="./index.html">
+
+                        <i class="fa-solid fa-house me-1"></i>
+
+                        Home
+
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a class="nav-link text-white"
+                       href="./addProduct.html">
+
+                        <i class="fa-solid fa-plus me-1"></i>
+
+                        Add Product
+
+                    </a>
+
+                </li>
+
+
+            </ul>
+<!-- Wishlist -->
+
+<a class="btn btn-outline-light position-relative me-3"
+   href="./wishlist.html">
+
+    <i class="fa-regular fa-heart"></i>
+
+    <span class="position-absolute top-0 start-100
+                 translate-middle badge rounded-pill bg-danger"
+          id="wishlistLength">
+        0
+    </span>
+
+</a>
+
+            <!-- Cart -->
+
+            <a class="btn btn-outline-light position-relative"
+               href="./cart.html">
+
+                <i class="fa-solid fa-cart-shopping me-2"></i>
+
+                Cart
+
+
+                <span class="position-absolute top-0 start-100
+                             translate-middle badge rounded-pill bg-danger"
+                      id="cartLength">
+
+                    0
+
+                </span>
+
+            </a>
+
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero-section py-5">
+
+    <div class="container py-4">
+
+
+        <div class="row align-items-center g-5">
+
+
+            <!-- LEFT -->
+
+            <div class="col-lg-6">
+
+
+                <span class="badge bg-primary px-3 py-2 mb-3">
+
+                    <i class="fa-solid fa-star me-1"></i>
+
+                    Welcome to our store
+
+                </span>
+
+
+                <h1 class="display-4 fw-bold mb-3">
+
+                    Shop Your
+
+                    <span class="text-primary">
+                        Favorite Products
+                    </span>
+
+                </h1>
+
+
+                <p class="lead text-secondary">
+
+                    Discover amazing products at affordable prices.
+                    Enjoy a simple, fast and secure shopping experience.
+
+                </p>
+
+
+                <!-- Buttons -->
+
+                <div class="mt-4">
+
+
+                    <a href="#products"
+                       class="btn btn-primary btn-lg rounded-pill px-4 me-2">
+
+                        <i class="fa-solid fa-bag-shopping me-2"></i>
+
+                        Shop Now
+
+                    </a>
+
+
+                    <a href="./addProduct.html"
+                       class="btn btn-outline-dark btn-lg rounded-pill px-4">
+
+                        <i class="fa-solid fa-plus me-2"></i>
+
+                        Add Product
+
+                    </a>
+
+
+                </div>
+
+
+
+                <!-- FEATURES -->
+
+                <div class="row mt-5 g-3">
+
+
+                    <!-- Feature 1 -->
+
+                    <div class="col-6">
+
+                        <div class="feature-box d-flex align-items-center">
+
+                            <div class="bg-primary bg-opacity-10
+                                        text-primary rounded-circle p-3">
+
+                                <i class="fa-solid fa-truck"></i>
+
+                            </div>
+
+
+                            <div class="ms-3">
+
+                                <h6 class="mb-0 fw-bold">
+                                    Fast Delivery
+                                </h6>
+
+                                <small class="text-muted">
+                                    Quick & reliable
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- Feature 2 -->
+
+                    <div class="col-6">
+
+                        <div class="feature-box d-flex align-items-center">
+
+                            <div class="bg-success bg-opacity-10
+                                        text-success rounded-circle p-3">
+
+                                <i class="fa-solid fa-shield-halved"></i>
+
+                            </div>
+
+
+                            <div class="ms-3">
+
+                                <h6 class="mb-0 fw-bold">
+                                    Secure Shopping
+                                </h6>
+
+                                <small class="text-muted">
+                                    Safe & trusted
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- RIGHT -->
+
+            <div class="col-lg-6">
+
+
+                <div class="position-relative">
+
+
+                    <img
+                        src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80"
+                        class="img-fluid rounded-4 shadow-lg w-100 hero-image"
+                        alt="Shopping Store">
+
+
+                    <!-- Floating Card -->
+
+                    <div class="position-absolute bottom-0 start-0
+                                bg-white shadow rounded-4 p-3 m-3
+                                floating-card">
+
+
+                        <div class="d-flex align-items-center">
+
+
+                            <div class="bg-warning rounded-circle
+                                        p-2 text-white">
+
+                                <i class="fa-solid fa-star"></i>
+
+                            </div>
+
+
+                            <div class="ms-2">
+
+                                <strong>
+                                    Best Products
+                                </strong>
+
+                                <br>
+
+                                <small class="text-muted">
+                                    Quality you can trust
+                                </small>
+
+                            </div>
+
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= PRODUCTS ================= -->
+
+<section id="products"
+         class="product-section py-5">
+
+
+    <div class="container">
+
+
+        <!-- Heading -->
+
+        <div class="text-center mb-5">
+
+
+            <span class="badge bg-primary px-3 py-2 mb-2">
+
+                <i class="fa-solid fa-box-open me-1"></i>
+
+                Our Collection
+
+            </span>
+
+
+            <h2 class="fw-bold section-title">
+
+                Featured Products
+
+            </h2>
+
+
+            <p class="text-muted mt-3">
+
+                Explore our latest products
+
+            </p>
+
+
+        </div>
+
+
+        <!-- Products Render -->
+
+        <div class="row g-4"
+             id="renderProducts">
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= SCRIPT ================= -->
+
+<script src="script.js"></script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+</script>
+
+
+</body>
+
+</html>

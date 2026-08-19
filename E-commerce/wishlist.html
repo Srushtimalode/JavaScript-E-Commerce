@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Wishlist | E-Commerce</title>
+
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+    <!-- Bootstrap -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+
+    <style>
+
+        body {
+            background: #f5f7fb;
+        }
+
+        .wishlist-section {
+            min-height: 75vh;
+        }
+
+        .section-title {
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: #dc3545;
+            border-radius: 10px;
+            margin: 10px auto 0;
+        }
+
+        .wishlist-card {
+            transition: 0.3s;
+        }
+
+        .wishlist-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .wishlist-image {
+            height: 210px;
+            object-fit: contain;
+            transition: 0.3s;
+        }
+
+        .wishlist-card:hover .wishlist-image {
+            transform: scale(1.05);
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+
+    <div class="container">
+
+
+        <!-- Logo -->
+
+        <a class="navbar-brand fw-bold fs-4 text-warning"
+           href="./index.html">
+
+            <i class="fa-solid fa-store me-2"></i>
+
+            E-Commerce
+
+        </a>
+
+
+        <!-- Mobile Button -->
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+        <div class="collapse navbar-collapse"
+             id="navbarSupportedContent">
+
+
+            <!-- Menu -->
+
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+
+                <!-- Home -->
+
+                <li class="nav-item">
+
+                    <a class="nav-link text-white"
+                       href="./index.html">
+
+                        <i class="fa-solid fa-house me-1"></i>
+
+                        Home
+
+                    </a>
+
+                </li>
+
+
+                <!-- Add Product -->
+
+                <li class="nav-item">
+
+                    <a class="nav-link text-white"
+                       href="./addProduct.html">
+
+                        <i class="fa-solid fa-plus me-1"></i>
+
+                        Add Product
+
+                    </a>
+
+                </li>
+
+
+            </ul>
+
+
+            <!-- Wishlist -->
+
+            <a class="btn btn-outline-light position-relative me-3"
+               href="./wishlist.html">
+
+                <i class="fa-solid fa-heart text-danger"></i>
+
+                <span class="position-absolute top-0 start-100
+                             translate-middle badge rounded-pill bg-danger"
+                      id="wishlistLength">
+
+                    0
+
+                </span>
+
+            </a>
+
+
+            <!-- Cart -->
+
+            <a class="btn btn-outline-light position-relative"
+               href="./cart.html">
+
+                <i class="fa-solid fa-cart-shopping me-2"></i>
+
+                Cart
+
+                <span class="position-absolute top-0 start-100
+                             translate-middle badge rounded-pill bg-danger"
+                      id="cartLength">
+
+                    0
+
+                </span>
+
+            </a>
+
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+
+<!-- ================= WISHLIST SECTION ================= -->
+
+<section class="wishlist-section py-5">
+
+
+    <div class="container">
+
+
+        <!-- Heading -->
+
+        <div class="text-center mb-5">
+
+
+            <span class="badge bg-danger px-3 py-2 mb-2">
+
+                <i class="fa-solid fa-heart me-1"></i>
+
+                My Wishlist
+
+            </span>
+
+
+            <h1 class="fw-bold section-title">
+
+                Your Wishlist
+
+            </h1>
+
+
+            <p class="text-muted mt-3">
+
+                Your favorite products are saved here
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- Wishlist Products -->
+
+        <div class="row g-4"
+             id="renderWishlist">
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= SCRIPT ================= -->
+
+<script src="script.js"></script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+
+</html>

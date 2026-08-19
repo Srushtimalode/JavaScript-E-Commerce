@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Add Product | E-Commerce</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold fs-4 text-warning"
+           href="./index.html">
+
+            <i class="fa-solid fa-store me-2"></i>
+            E-Commerce
+
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse"
+             id="navbarSupportedContent">
+
+            <ul class="navbar-nav me-auto">
+
+                <li class="nav-item">
+
+                    <a class="nav-link text-white"
+                       href="./index.html">
+
+                        <i class="fa-solid fa-house me-1"></i>
+                        Home
+
+                    </a>
+
+                </li>
+
+                <li class="nav-item">
+
+                    <a class="nav-link active text-white"
+                       href="./addProduct.html">
+
+                        <i class="fa-solid fa-plus me-1"></i>
+                        Add Product
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+
+            <a class="btn btn-outline-light position-relative"
+               href="./cart.html">
+
+                <i class="fa-solid fa-cart-shopping me-2"></i>
+                Cart
+
+                <span class="position-absolute top-0 start-100
+                             translate-middle badge rounded-pill bg-danger"
+                      id="cartLength">
+                    0
+                </span>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- Add Product -->
+
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="row justify-content-center">
+
+            <div class="col-12 col-md-10 col-lg-7">
+
+                <div class="card border-0 shadow-lg rounded-4">
+
+                    <div class="card-header bg-primary text-white
+                                text-center py-4 rounded-top-4">
+
+                        <div class="bg-white text-primary
+                                    rounded-circle d-inline-flex
+                                    align-items-center justify-content-center"
+                             style="width:65px;height:65px;">
+
+                            <i class="fa-solid fa-box-open fs-3"></i>
+
+                        </div>
+
+                        <h3 class="fw-bold mt-3 mb-1">
+                            Add New Product
+                        </h3>
+
+                        <p class="mb-0 opacity-75">
+                            Add your product details below
+                        </p>
+
+                    </div>
+
+
+                    <div class="card-body p-4 p-md-5">
+
+                        <form>
+
+                            <!-- Name -->
+
+                            <div class="mb-4">
+
+                                <label class="form-label fw-semibold">
+                                    Product Name
+                                </label>
+
+                                <div class="input-group">
+
+                                    <span class="input-group-text">
+                                        <i class="fa-solid fa-tag"></i>
+                                    </span>
+
+                                    <input
+                                        type="text"
+                                        class="form-control"
+                                        placeholder="Enter product name"
+                                        required
+                                        id="NameInput">
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- Description -->
+
+                            <div class="mb-4">
+
+                                <label class="form-label fw-semibold">
+                                    Product Description
+                                </label>
+
+                                <div class="input-group">
+
+                                    <span class="input-group-text">
+                                        <i class="fa-solid fa-align-left"></i>
+                                    </span>
+
+                                    <input
+                                        type="text"
+                                        class="form-control"
+                                        placeholder="Enter product description"
+                                        required
+                                        id="describtionInput">
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- Price -->
+
+                            <div class="mb-4">
+
+                                <label class="form-label fw-semibold">
+                                    Product Price
+                                </label>
+
+                                <div class="input-group">
+
+                                    <span class="input-group-text">
+                                        ₹
+                                    </span>
+
+                                    <input
+                                        type="number"
+                                        class="form-control"
+                                        placeholder="Enter product price"
+                                        required
+                                        id="priceInput">
+
+                                </div>
+
+                            </div>
+
+                             <div class="mb-4">
+
+                                <label class="form-label fw-semibold">
+                                    Product Discount
+                                </label>
+
+                                <div class="input-group">
+
+                                    <span class="input-group-text">
+                                       
+                                    </span>
+
+                                    <input
+                                        type="number"
+                                        class="form-control"
+                                        placeholder="Enter product price"
+                                        required
+                                        id="priceDisInput">
+
+                                </div>
+
+                            </div>
+                            <!-- Image -->
+
+                            <div class="mb-4">
+
+                                <label class="form-label fw-semibold">
+                                    Product Image URL
+                                </label>
+
+                                <div class="input-group">
+
+                                    <span class="input-group-text">
+                                        <i class="fa-solid fa-image"></i>
+                                    </span>
+
+                                    <input
+                                        type="text"
+                                        class="form-control"
+                                        placeholder="Enter product image URL"
+                                        required
+                                        id="imagePathInput">
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- Button -->
+
+                            <button
+                                type="submit"
+                                class="btn btn-primary btn-lg w-100 rounded-pill"
+                                id="addNewBtn">
+
+                                <i class="fa-solid fa-plus me-2"></i>
+
+                                Add New Product
+
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<script src="script.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+</script>
+
+</body>
+</html>

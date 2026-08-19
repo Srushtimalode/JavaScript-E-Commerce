@@ -1,0 +1,245 @@
+/* =========================
+   General
+========================= */
+
+body {
+    background-color: #f8f9fa;
+}
+
+
+/* =========================
+   Navbar
+========================= */
+
+.navbar {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-brand {
+    font-size: 24px;
+    letter-spacing: 0.5px;
+}
+
+.navbar .nav-link {
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #ffc107 !important;
+}
+
+.navbar .fa-cart-shopping {
+    transition: 0.3s;
+}
+
+.navbar .fa-cart-shopping:hover {
+    color: #ffc107;
+    transform: scale(1.15);
+}
+
+
+/* =========================
+   Hero Section
+========================= */
+
+.hero {
+    background: linear-gradient(135deg, #f8f9fa, #e9f2ff);
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.15;
+}
+
+.hero p {
+    max-width: 550px;
+    line-height: 1.7;
+}
+
+.hero .btn {
+    transition: 0.3s;
+}
+
+.hero .btn:hover {
+    transform: translateY(-3px);
+}
+
+.hero img {
+    max-width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================
+   Product Section
+========================= */
+
+#renderProducts {
+    padding-top: 25px;
+    padding-bottom: 40px;
+}
+
+
+/* =========================
+   Product Card
+========================= */
+
+#renderProducts .card {
+    height: 100%;
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    background-color: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+#renderProducts .card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Product Image */
+
+.customImgCard {
+    width: 100%;
+    height: 220px;
+    object-fit: contain !important;
+    padding: 15px;
+    background-color: #f8f9fa;
+    display: block;
+    transition: 0.3s;
+}
+
+#renderProducts .card:hover .customImgCard {
+    transform: scale(1.04);
+}
+
+
+/* Card Body */
+
+#renderProducts .card-body {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+#renderProducts .card-title {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+#renderProducts .card-text {
+    color: #6c757d;
+    min-height: 45px;
+}
+
+
+/* Add To Cart Button */
+
+#renderProducts .card-body .btn {
+    margin-top: auto;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+#renderProducts .card-body .btn:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   Add Product Form
+========================= */
+
+.container form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.container form .form-control {
+    border-radius: 10px;
+    padding: 11px 14px;
+}
+
+.container form .form-control:focus {
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);
+}
+
+.container form .btn {
+    border-radius: 10px;
+}
+
+
+/* =========================
+   Cart
+========================= */
+
+#renderCart {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+#renderCart td,
+#renderCart th {
+    vertical-align: middle;
+}
+
+#amtDetails {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+#amtDetails p {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #eee;
+    padding: 10px 0;
+}
+
+#amtDetails p:last-child {
+    font-size: 20px;
+    font-weight: bold;
+    border-bottom: none;
+}
+
+
+/* =========================
+   Mobile Responsive
+========================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+        text-align: center;
+        min-height: auto;
+        padding: 50px 0;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero img {
+        height: 280px;
+        margin-top: 20px;
+    }
+
+    #renderProducts .card {
+        margin-bottom: 10px;
+    }
+
+}
